@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(echo \"---EXIT:$?---\")",
+      "Bash(git init *)",
+      "Bash(git remote *)",
+      "Bash(git config *)"
+    ]
+  }
+}
